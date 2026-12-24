@@ -35,3 +35,12 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter les consignes du fabricant et ne jamais utiliser un brasero ou barbecue au charbon dans un espace clos.
 
 Utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite. Respecter la chaîne du froid et éviter les contaminations croisées entre viande crue et aliments cuits.
+
+## Recette actualisée
+
+- [Recette complète générée](recette-complete.md)
+- [Ingrédients](ingredients.md)
+- [Instructions](instructions.md)
+- [Bibliothèque commune](https://github.com/francois-vallin/cuisine-commune)
+
+La recette complète est la référence actualisée automatiquement ; le contenu historique ci-dessus est conservé.
