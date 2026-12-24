@@ -12,3 +12,4 @@
 
 {{ include:local:instructions.md }}
 
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
