@@ -7,13 +7,13 @@
 ### Préparer la sauce
 
 1. Faire revenir les lardons dans une cocotte, puis les retirer.
-1. Dorer le sanglier dans un peu d’huile, ajouter les légumes égouttés, puis la farine. Mélanger.
+1. Chauffer un peu d’huile. {{ include:techniques/saisie-parametree.md }} Ajouter les légumes égouttés. {{ include:techniques/liaison-farine.md }}
 1. Verser le vin de la marinade et remettre les lardons. Porter à ébullition avant de poursuivre à feu doux.
 ### Cuisson
 
 {{ include:techniques/mijotage-civets.md }}
 
-Faire revenir les champignons séparément et les incorporer 30 minutes avant la fin.
+{{ include:garnitures/champignons-parametres.md }}
 
 {{ include:securite/temperature-civets.md }}
 
@@ -22,3 +22,7 @@ Faire revenir les champignons séparément et les incorporer 30 minutes avant la
 {{ include:securite/hygiene.md }}
 
 {{ include:securite/trichines.md }}
+
+## Conservation et réchauffage
+
+{{ include:securite/conservation.md }}
