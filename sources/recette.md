@@ -18,6 +18,8 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 
 {{ include:techniques/mijotage.md }}
 
+{{ include:techniques/foyer.md }}
+
 {{ include:energie/bois.md }}
 
 {{ include:energie/charbon.md }}
