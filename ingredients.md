@@ -1,4 +1,4 @@
-# Ingrédients
+## Ingrédients
 
 - 1 kg de sanglier
 - 75 cl de vin rouge corsé
