@@ -1,8 +1,10 @@
 # Civet de sanglier traditionnel
 
-**Version 1.0.0**
+**Version 1.1.0**
 
 Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
+
+**Mode de cuisson :** cuisinière à bois ou foyer au charbon, avec une chauffe stable et un léger frémissement.
 
 ## Ingrédients
 
@@ -14,8 +16,9 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 - 2 carottes
 - 2 gousses d’ail
 - 2 cuillères à soupe de farine
-- Thym, 2 feuilles de laurier
-- 4 baies de genièvre (facultatives)
+- 2 branches de thym
+- 2 feuilles de laurier
+- 6 baies de genièvre
 - Huile, sel, poivre
 
 ## Préparation
@@ -28,5 +31,7 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 6. Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30. Faire revenir les champignons séparément et les incorporer 30 minutes avant la fin. Vérifier que la viande atteint au minimum **71 °C à cœur** à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
 
 ## Précautions sanitaires
+
+Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter les consignes du fabricant et ne jamais utiliser un brasero ou barbecue au charbon dans un espace clos.
 
 Utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite. Respecter la chaîne du froid et éviter les contaminations croisées entre viande crue et aliments cuits.
