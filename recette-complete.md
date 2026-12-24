@@ -6,7 +6,7 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 
 **Mode de cuisson :** cuisinière à bois ou foyer au charbon, avec une chauffe stable et un léger frémissement.
 
-## Ingrédients
+# Ingrédients
 
 - 1 kg de sanglier
 - 75 cl de vin rouge corsé
@@ -21,7 +21,7 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 - 6 baies de genièvre
 - Huile, sel, poivre
 
-## Préparation
+# Préparation
 
 1. Découper le sanglier en morceaux de 4 à 5 cm. Faire mariner au réfrigérateur pendant 12 à 24 h avec le vin, les carottes, les oignons, l’ail et les aromates.
 2. Égoutter et éponger la viande. Réserver le liquide de marinade et les légumes.
@@ -37,6 +37,10 @@ Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter 
 Utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite. Respecter la chaîne du froid et éviter les contaminations croisées entre viande crue et aliments cuits.
 
 ## Techniques communes
+
+Faire mariner au réfrigérateur, dans un récipient alimentaire couvert. Égoutter et éponger la viande avant de la saisir. Réserver la marinade selon la recette et la porter à ébullition avant de poursuivre la cuisson.
+
+Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
 
 Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
 
