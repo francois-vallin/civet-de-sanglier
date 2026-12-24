@@ -54,7 +54,7 @@ Réserver le liquide de marinade et les légumes.
 
 1. Faire revenir les lardons dans une cocotte, puis les retirer.
 1. Chauffer un peu d’huile. Saisir le sanglier par petites fournées, sans entasser les morceaux.  Ajouter les légumes égouttés. Incorporer la farine en mélangeant soigneusement. La laisser cuire brièvement sans la brûler avant d'ajouter progressivement le liquide.
-1. Verser le vin de la marinade et remettre les lardons. Porter à ébullition avant de poursuivre à feu doux.
+1. Utiliser le vin de la marinade pour déglacer. Verser le liquide de déglaçage dans le récipient et décoller les sucs avec une cuillère adaptée. Si le liquide provient d'une marinade de viande crue, le porter à ébullition avant de poursuivre. Remettre les lardons et poursuivre à feu doux.
 ### Cuisson
 
 Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
