@@ -8,7 +8,7 @@
 
 1. Faire revenir les lardons dans une cocotte, puis les retirer.
 1. Chauffer un peu d’huile. {{ include:techniques/saisie-parametree.md }} Ajouter les légumes égouttés. {{ include:techniques/liaison-farine.md }}
-1. Verser le vin de la marinade et remettre les lardons. Porter à ébullition avant de poursuivre à feu doux.
+1. Utiliser le vin de la marinade pour déglacer. {{ include:techniques/deglacage.md }} Remettre les lardons et poursuivre à feu doux.
 ### Cuisson
 
 {{ include:techniques/mijotage-civets.md }}
