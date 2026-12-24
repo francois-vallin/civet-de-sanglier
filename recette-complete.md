@@ -72,13 +72,13 @@ Réserver le liquide de marinade et les légumes.
 ### Préparer la sauce
 
 1. Faire revenir les lardons dans une cocotte, puis les retirer.
-1. Dorer le sanglier dans un peu d’huile, ajouter les légumes égouttés, puis la farine. Mélanger.
+1. Chauffer un peu d’huile. Saisir le sanglier par petites fournées, sans entasser les morceaux.  Ajouter les légumes égouttés. Incorporer la farine en mélangeant soigneusement. La laisser cuire brièvement sans la brûler avant d'ajouter progressivement le liquide.
 1. Verser le vin de la marinade et remettre les lardons. Porter à ébullition avant de poursuivre à feu doux.
 ### Cuisson
 
 Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
 
-Faire revenir les champignons séparément et les incorporer 30 minutes avant la fin.
+Faire revenir les champignons séparément dans un peu de matière grasse. Les incorporer 30 minutes avant la fin de la cuisson.
 
 Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
 
@@ -87,5 +87,9 @@ Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
 
 Pour le sanglier, utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite.
+
+## Conservation et réchauffage
+
+Répartir rapidement les restes en petites portions dans des récipients propres. Réfrigérer dans les deux heures suivant la cuisson, à 4 °C maximum, et consommer dans les trois jours. Réchauffer uniquement la portion nécessaire jusqu'à ce qu'elle soit bien chaude à cœur (au moins 74 °C). Ne pas laisser refroidir une grande cocotte pendant toute la nuit à température ambiante.
 
 [Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
