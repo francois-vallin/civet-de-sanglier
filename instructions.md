@@ -5,10 +5,16 @@
 3. Faire revenir les lardons dans une cocotte, puis les retirer.
 4. Dorer le sanglier dans un peu d’huile, ajouter les légumes égouttés, puis la farine. Mélanger.
 5. Verser le vin de la marinade et remettre les lardons. Porter à frémissement.
-6. Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30. Faire revenir les champignons séparément et les incorporer 30 minutes avant la fin. Vérifier que la viande atteint au minimum **71 °C à cœur** à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
+## Cuisson
+
+{{ include:techniques/mijotage-civets.md }}
+
+Faire revenir les champignons séparément et les incorporer 30 minutes avant la fin.
+
+{{ include:securite/temperature-civets.md }}
 
 ## Précautions sanitaires
 
-Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter les consignes du fabricant et ne jamais utiliser un brasero ou barbecue au charbon dans un espace clos.
+{{ include:securite/hygiene.md }}
 
-Utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite. Respecter la chaîne du froid et éviter les contaminations croisées entre viande crue et aliments cuits.
+{{ include:securite/trichines.md }}
