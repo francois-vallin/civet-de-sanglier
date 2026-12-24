@@ -23,5 +23,3 @@ Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
 {{ include:energie/bois.md }}
 
 {{ include:energie/charbon.md }}
-
-{{ include:securite/gibier.md }}
