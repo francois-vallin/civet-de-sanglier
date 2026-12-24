@@ -77,3 +77,5 @@ Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
 
 Pour le sanglier, utiliser de préférence une viande ayant fait l’objet d’une recherche de trichines. La marinade et la congélation domestique ne garantissent pas l’élimination de ce parasite.
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
