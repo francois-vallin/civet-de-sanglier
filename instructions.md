@@ -1,6 +1,6 @@
 ## Préparation
 
-1. Découper le sanglier en morceaux de 4 à 5 cm. Faire mariner au réfrigérateur pendant 12 à 24 h avec le vin, les carottes, les oignons, l’ail et les aromates.
+1. Découper le sanglier en morceaux de 4 à 5 cm. Faire mariner au réfrigérateur pendant {{ var:marinade }} avec le vin, les carottes, les oignons, l’ail et les aromates.
 2. Égoutter et éponger la viande. Réserver le liquide de marinade et les légumes.
 3. Faire revenir les lardons dans une cocotte, puis les retirer.
 4. Dorer le sanglier dans un peu d’huile, ajouter les légumes égouttés, puis la farine. Mélanger.
