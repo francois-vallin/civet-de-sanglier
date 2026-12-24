@@ -4,3 +4,9 @@ revision: main
 revision_effective: cuisine-commune.lock
 source: sources/recette.md
 sortie: recette-complete.md
+portions: 4
+marinade: 12 à 24 h
+cuisson: 3 h 30 à 5 h 30
+repos: Non précisé
+aliment_saisie: le sanglier
+apres_saisie: 
