@@ -2,7 +2,9 @@
 
 **Version 1.1.0**
 
-Pour 4 personnes • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 30
+**Portions :** {{ var:portions }} personnes
+
+**Marinade :** {{ var:marinade }} · **Cuisson :** {{ var:cuisson }} · **Repos :** {{ var:repos }}
 
 **Mode de cuisson :** cuisinière à bois ou foyer au charbon, avec une chauffe stable et un léger frémissement.
 
